@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventures in Angles</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Adventures in Angles 🐊</h1>
+            <p>Let's learn about corners!</p>
+        </header>
+
+        <main>
+            <!-- Section 1: The Hungry Alligator -->
+            <section id="intro" class="card">
+                <h2>1. The Hungry Alligator</h2>
+                <p>Imagine a hungry alligator opening its mouth!</p>
+                <div class="alligator-demo">
+                    <div class="alligator-jaw top-jaw"></div>
+                    <div class="alligator-jaw bottom-jaw"></div>
+                    <div class="vertex-point"></div>
+                </div>
+                <p class="instruction">Drag the slider to open the mouth!</p>
+                <input type="range" id="alligator-slider" min="0" max="180" value="30">
+                <p id="alligator-text">Small opening...</p>
+            </section>
+
+            <!-- Section 2: Angle Explorer -->
+            <section id="explorer" class="card">
+                <h2>2. Angle Explorer</h2>
+                <p>You can make your own angles. Drag the orange dot!</p>
+                <div class="canvas-container">
+                    <canvas id="angle-canvas" width="400" height="300"></canvas>
+                    <div id="angle-feedback" class="feedback-badge">Acute</div>
+                </div>
+                <div class="angle-info">
+                    <span id="angle-value">45°</span>
+                </div>
+            </section>
+
+            <!-- Section 3: Quiz -->
+            <section id="quiz" class="card">
+                <h2>3. Angle Detective</h2>
+                <p>Can you find the right answer?</p>
+                <div id="quiz-container">
+                    <div id="question-area">
+                        <!-- Questions will be injected here -->
+                    </div>
+                    <div id="options-area" class="options-grid">
+                        <!-- Options will be injected here -->
+                    </div>
+                    <div id="quiz-feedback"></div>
+                    <button id="next-btn" class="hidden">Next Question ➡️</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Made for future geometers! 📐</p>
+        </footer>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
